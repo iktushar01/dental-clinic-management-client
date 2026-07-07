@@ -1,13 +1,11 @@
-"use client";
-
 import Banner from "./banner";
 
 const Home = () => {
   return (
-    <div>
-        <Banner />
-    </div>
-  )
-} 
+    <main>
+      <Banner />
+    </main>
+  );
+};
 
 export default Home;
